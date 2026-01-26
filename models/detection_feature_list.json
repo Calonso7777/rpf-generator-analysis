@@ -1,0 +1,23 @@
+[
+  "dur_s",
+  "max_abs_dfdt",
+  "max_abs_df",
+  "area_abs_df",
+  "area_df_signed",
+  "area_df_positive",
+  "area_df_negative",
+  "attack_time_s",
+  "decay_time_s",
+  "symmetry_ratio",
+  "peak_df_time_offset_s",
+  "peak_dfdt_time_offset_s",
+  "rms_df",
+  "rms_dfdt",
+  "skewness_df",
+  "kurtosis_df",
+  "time_above_deadband",
+  "time_above_stdband",
+  "pct_above_deadband",
+  "num_zero_crossings_df",
+  "num_sign_changes_dfdt"
+]

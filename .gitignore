@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== Entornos virtuales =====
+envTFG/
+venv/
+.env/
+
+# ===== Pytest =====
+.pytest_cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== VSCode =====
+.vscode/
+TFG.code-workspace
+
+# ===== Datos: NO subir datasets =====
+data/
+test.parquet
+
+# ===== Resultados: NO subir figuras ni modelos =====
+results/
+
+# ===== Archivos temporales =====
+*.log
+*.tmp
+*.bak
